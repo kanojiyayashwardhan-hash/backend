@@ -1,0 +1,508 @@
+[
+  {
+    "id": "mahadbt-shahu",
+    "level": "Maharashtra State",
+    "category": "Education",
+    "stateReq": "Maharashtra",
+    "minAge": 16,
+    "maxAge": 35,
+    "genderReq": "all",
+    "occupations": [
+      "student"
+    ],
+    "categories": [
+      "General",
+      "SEBC"
+    ],
+    "maxIncome": 800000,
+    "officialUrl": "https://mahadbt.maharashtra.gov.in/",
+    "helpline": "MahaDBT Portal: mahadbt.maharashtra.gov.in",
+    "keywords": [
+      "scholarship",
+      "mahadbt",
+      "shahu",
+      "college",
+      "btech",
+      "engineering",
+      "tuition",
+      "fee",
+      "student",
+      "शिष्यवृत्ती",
+      "छात्रवृत्ति"
+    ],
+    "title": {
+      "en": "Rajarshi Chhatrapati Shahu Maharaj Shikshan Shulkh Shishyavrutti (MahaDBT)",
+      "hi": "राजर्षि छत्रपति शाहू महाराज शिक्षण शुल्क छात्रवृत्ति (MahaDBT)",
+      "mr": "राजर्षी छत्रपती शाहू महाराज शिक्षण शुल्क शिष्यवृत्ती योजना (MahaDBT)"
+    },
+    "benefit": {
+      "en": "Tuition & exam fee reimbursement: up to 100% for family income up to ₹2.5 lakh, and 50% for income between ₹2.5 lakh and ₹8 lakh.",
+      "hi": "ट्यूशन और परीक्षा शुल्क प्रतिपूर्ति: ₹2.5 लाख तक की आय पर 100% तक और ₹2.5 से ₹8 लाख की आय पर 50% तक।",
+      "mr": "शिक्षण व परीक्षा शुल्क प्रतिपूर्ती: ₹2.5 लाखांपर्यंतच्या उत्पन्नासाठी 100% पर्यंत आणि ₹2.5 ते ₹8 लाखांसाठी 50% पर्यंत."
+    },
+    "eligibility": {
+      "en": "Maharashtra domicile student in General or SEBC category, family annual income <= ₹8,00,000, CAP admission in approved course, first two children, no gap >= 2 years.",
+      "hi": "महाराष्ट्र निवासी सामान्य या SEBC वर्ग के छात्र, पारिवारिक वार्षिक आय ₹8,00,000 तक, मान्यता प्राप्त पाठ्यक्रम में प्रवेश।",
+      "mr": "महाराष्ट्र रहिवासी खुला किंवा SEBC प्रवर्गातील विद्यार्थी, कौटुंबिक वार्षिक उत्पन्न ₹8,00,000 पर्यंत, मान्यताप्राप्त अभ्यासक्रमात प्रवेश."
+    },
+    "documents": [
+      "Aadhaar Card (linked to bank account)",
+      "Maharashtra Domicile Certificate",
+      "Annual Family Income Certificate",
+      "CAP Allotment Letter / College Admission Receipt",
+      "Previous Year Mark Sheet & Attendance Certificate",
+      "Family Declaration (first two children)"
+    ]
+  },
+  {
+    "id": "mahadbt-postmatric",
+    "level": "Maharashtra State",
+    "category": "Education",
+    "stateReq": "Maharashtra",
+    "minAge": 15,
+    "maxAge": 35,
+    "genderReq": "all",
+    "occupations": [
+      "student"
+    ],
+    "categories": [
+      "OBC",
+      "SC",
+      "ST"
+    ],
+    "maxIncome": 250000,
+    "officialUrl": "https://mahadbt.maharashtra.gov.in/",
+    "helpline": "MahaDBT Portal: mahadbt.maharashtra.gov.in",
+    "keywords": [
+      "obc",
+      "sc",
+      "st",
+      "post matric",
+      "scholarship",
+      "mahadbt",
+      "hostel",
+      "maintenance",
+      "student",
+      "शिष्यवृत्ती",
+      "छात्रवृत्ति"
+    ],
+    "title": {
+      "en": "MahaDBT Post-Matric Scholarship (OBC / SC / ST Students)",
+      "hi": "MahaDBT पोस्ट-मैट्रिक छात्रवृत्ति (OBC / SC / ST छात्र)",
+      "mr": "MahaDBT मॅट्रिकोत्तर शिष्यवृत्ती योजना (OBC / SC / ST विद्यार्थी)"
+    },
+    "benefit": {
+      "en": "Covers tuition fees, exam fees, and maintenance allowance for eligible students pursuing approved post-matric and professional courses.",
+      "hi": "पात्र पोस्ट-मैट्रिक और प्रोफेशनल छात्रों के लिए ट्यूशन फीस, परीक्षा शुल्क और निर्वाह भत्ता।",
+      "mr": "पात्र मॅट्रिकोत्तर व व्यावसायिक अभ्यासक्रमाच्या विद्यार्थ्यांसाठी शिक्षण शुल्क, परीक्षा शुल्क व निर्वाह भत्ता."
+    },
+    "eligibility": {
+      "en": "Maharashtra resident belonging to OBC, SC, or ST category pursuing approved post-matric or professional course. Annual family income <= ₹2,50,000 for ST / GOI maintenance allowance.",
+      "hi": "महाराष्ट्र निवासी OBC, SC या ST वर्ग के छात्र जो मान्यता प्राप्त पोस्ट-मैट्रिक या प्रोफेशनल कोर्स कर रहे हैं।",
+      "mr": "महाराष्ट्र रहिवासी OBC, SC किंवा ST प्रवर्गातील विद्यार्थी, मान्यताप्राप्त महाविद्यालयीन अभ्यासक्रमात प्रवेशित."
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Caste Certificate (and Caste Validity for professional courses)",
+      "Maharashtra Domicile Certificate",
+      "Family Annual Income Certificate",
+      "Previous Year Mark Sheet",
+      "Aadhaar-linked Bank Account Passbook"
+    ]
+  },
+  {
+    "id": "nsp-central",
+    "level": "Central Government",
+    "category": "Education",
+    "stateReq": "Any",
+    "minAge": 10,
+    "maxAge": 35,
+    "genderReq": "all",
+    "occupations": [
+      "student"
+    ],
+    "categories": [
+      "General",
+      "SEBC",
+      "OBC",
+      "SC",
+      "ST"
+    ],
+    "maxIncome": 800000,
+    "officialUrl": "https://scholarships.gov.in/",
+    "helpline": "National Scholarship Portal: scholarships.gov.in",
+    "keywords": [
+      "nsp",
+      "national scholarship",
+      "central",
+      "otr",
+      "student",
+      "merit",
+      "minority",
+      "छात्रवृत्ति",
+      "शिष्यवृत्ती"
+    ],
+    "title": {
+      "en": "National Scholarship Portal (NSP) — Central Scholarships",
+      "hi": "राष्ट्रीय छात्रवृत्ति पोर्टल (NSP) — केंद्रीय छात्रवृत्तियाँ",
+      "mr": "राष्ट्रीय शिष्यवृत्ती पोर्टल (NSP) — केंद्र सरकार शिष्यवृत्ती"
+    },
+    "benefit": {
+      "en": "One-stop portal for Central Government merit, minority, disability, and post-matric scholarships paid via DBT.",
+      "hi": "केंद्र सरकार की मेरिट, अल्पसंख्यक, दिव्यांग और पोस्ट-मैट्रिक छात्रवृत्तियों के लिए एक पोर्टल, सीधे बैंक खाते में भुगतान।",
+      "mr": "केंद्र सरकारच्या गुणवत्ता, अल्पसंख्याक, दिव्यांग व मॅट्रिकोत्तर शिष्यवृत्तींसाठी एकच पोर्टल, थेट बँक खात्यात रक्कम."
+    },
+    "eligibility": {
+      "en": "Indian students in school, undergraduate, or postgraduate courses. One Time Registration (OTR) using Aadhaar is required.",
+      "hi": "स्कूल, स्नातक या स्नातकोत्तर भारतीय छात्र। आवेदन के लिए आधार द्वारा वन टाइम रजिस्ट्रेशन (OTR) अनिवार्य है।",
+      "mr": "शाळा, पदवी किंवा पदव्युत्तर भारतीय विद्यार्थी. अर्जासाठी आधारद्वारे वन टाइम रजिस्ट्रेशन (OTR) आवश्यक आहे."
+    },
+    "documents": [
+      "Aadhaar Card (for NSP One Time Registration - OTR)",
+      "Bonafide Student Certificate",
+      "Previous Exam Mark Sheet",
+      "Family Income Certificate",
+      "Aadhaar-seeded Bank Account Details"
+    ]
+  },
+  {
+    "id": "ladki-bahin",
+    "level": "Maharashtra State",
+    "category": "Women",
+    "stateReq": "Maharashtra",
+    "minAge": 21,
+    "maxAge": 65,
+    "genderReq": "female",
+    "occupations": [
+      "student",
+      "farmer",
+      "artisan",
+      "senior",
+      "other"
+    ],
+    "categories": [
+      "General",
+      "SEBC",
+      "OBC",
+      "SC",
+      "ST"
+    ],
+    "maxIncome": 250000,
+    "officialUrl": "https://ladakibahin.maharashtra.gov.in/",
+    "helpline": "Official Portal: ladakibahin.maharashtra.gov.in",
+    "keywords": [
+      "ladki",
+      "bahin",
+      "women",
+      "woman",
+      "1500",
+      "mahila",
+      "female",
+      "लाडकी बहीण",
+      "महिला"
+    ],
+    "title": {
+      "en": "Mukhyamantri — Majhi Ladki Bahin Yojana",
+      "hi": "मुख्यमंत्री — माझी लाडकी बहीण योजना",
+      "mr": "मुख्यमंत्री — माझी लाडकी बहीण योजना"
+    },
+    "benefit": {
+      "en": "₹1,500 per month direct financial assistance transferred to the woman's Aadhaar-linked bank account (DBT).",
+      "hi": "पात्र महिलाओं के आधार-लिंक बैंक खाते में प्रति माह ₹1,500 की सीधी आर्थिक सहायता (DBT)।",
+      "mr": "पात्र महिलांच्या आधार-संलग्न बँक खात्यात दरमहा ₹1,500 ची थेट आर्थिक मदत (DBT)."
+    },
+    "eligibility": {
+      "en": "Female resident of Maharashtra aged 21–65 with annual family income <= ₹2,50,000 (married, widowed, divorced, abandoned, destitute, or one unmarried woman in family).",
+      "hi": "महाराष्ट्र निवासी 21 से 65 वर्ष की महिलाएं, पारिवारिक वार्षिक आय ₹2,50,000 तक।",
+      "mr": "महाराष्ट्र रहिवासी 21 ते 65 वयोगटातील महिला, कौटुंबिक वार्षिक उत्पन्न ₹2,50,000 पर्यंत."
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Maharashtra Domicile Certificate (or accepted residence proof)",
+      "Ration Card / Income Certificate (<= ₹2.5 lakh)",
+      "Aadhaar-linked Bank Account Details",
+      "Signed Affirmation Letter (Hamipatra)"
+    ]
+  },
+  {
+    "id": "ayushman-pmjay",
+    "level": "Central Government",
+    "category": "Healthcare",
+    "stateReq": "Any",
+    "minAge": 0,
+    "maxAge": 120,
+    "genderReq": "all",
+    "occupations": [
+      "student",
+      "farmer",
+      "artisan",
+      "senior",
+      "other"
+    ],
+    "categories": [
+      "General",
+      "SEBC",
+      "OBC",
+      "SC",
+      "ST"
+    ],
+    "maxIncome": 250000,
+    "seniorUniversalAge": 70,
+    "officialUrl": "https://www.pmjay.gov.in/",
+    "helpline": "Toll-Free Helpline: 14555 / 1800-111-565",
+    "keywords": [
+      "ayushman",
+      "pmjay",
+      "health",
+      "hospital",
+      "medical",
+      "70",
+      "senior",
+      "vay vandana",
+      "आयुष्मान",
+      "आरोग्य"
+    ],
+    "title": {
+      "en": "Ayushman Bharat PM-JAY (incl. 70+ Vay Vandana Card)",
+      "hi": "आयुष्मान भारत PM-JAY (70+ वरिष्ठ नागरिक वय वंदना कार्ड सहित)",
+      "mr": "आयुष्मान भारत PM-JAY (70+ ज्येष्ठ नागरिक वय वंदना कार्डसह)"
+    },
+    "benefit": {
+      "en": "Cashless hospitalisation up to ₹5,00,000 per family per year at empanelled hospitals. All seniors aged 70+ get ₹5 lakh cover regardless of income.",
+      "hi": "सूचीबद्ध अस्पतालों में प्रति परिवार प्रति वर्ष ₹5,00,000 तक का कैशलेस इलाज। 70+ वर्ष के सभी वरिष्ठ नागरिकों को आय की परवाह किए बिना लाभ।",
+      "mr": "नोंदणीकृत रुग्णालयांमध्ये प्रति कुटुंब प्रति वर्ष ₹5,00,000 पर्यंत मोफत उपचार. 70+ वरील सर्व ज्येष्ठ नागरिकांना उत्पन्नाची मर्यादा नाही."
+    },
+    "eligibility": {
+      "en": "Economically disadvantaged families under SECC/RSBY criteria OR ALL Indian senior citizens aged 70+ irrespective of income.",
+      "hi": "आर्थिक रूप से कमजोर परिवार (SECC/RSBY) या 70 वर्ष और उससे अधिक आयु के सभी भारतीय वरिष्ठ नागरिक।",
+      "mr": "आर्थिकदृष्ट्या दुर्बल कुटुंबे (SECC/RSBY) किंवा 70 वर्षे व त्यावरील सर्व भारतीय ज्येष्ठ नागरिक."
+    },
+    "documents": [
+      "Aadhaar Card (for e-KYC)",
+      "Active Mobile Number linked with Aadhaar",
+      "Ration Card / Family ID (for family category)"
+    ]
+  },
+  {
+    "id": "mjpjay-mh",
+    "level": "Maharashtra State",
+    "category": "Healthcare",
+    "stateReq": "Maharashtra",
+    "minAge": 0,
+    "maxAge": 120,
+    "genderReq": "all",
+    "occupations": [
+      "student",
+      "farmer",
+      "artisan",
+      "senior",
+      "other"
+    ],
+    "categories": [
+      "General",
+      "SEBC",
+      "OBC",
+      "SC",
+      "ST"
+    ],
+    "maxIncome": 10000000,
+    "officialUrl": "https://www.myscheme.gov.in/schemes/mjpjay",
+    "helpline": "MJPJAY Toll-Free Helpline: 1800-233-2200 / 155388",
+    "keywords": [
+      "mjpjay",
+      "phule",
+      "arogya",
+      "maharashtra health",
+      "hospital",
+      "surgery",
+      "cashless",
+      "आरोग्य"
+    ],
+    "title": {
+      "en": "Mahatma Jyotirao Phule Jan Arogya Yojana (MJPJAY)",
+      "hi": "महात्मा ज्योतिराव फुले जन आरोग्य योजना (MJPJAY)",
+      "mr": "महात्मा जोतिराव फुले जन आरोग्य योजना (MJPJAY)"
+    },
+    "benefit": {
+      "en": "Cashless medical & surgical treatment up to ₹5,00,000 per family per year across Maharashtra (integrated with AB-PMJAY), plus ₹1,00,000 for road accident victims.",
+      "hi": "महाराष्ट्र के सूचीबद्ध अस्पतालों में प्रति परिवार प्रति वर्ष ₹5,00,000 तक का कैशलेस इलाज और सड़क दुर्घटना पीड़ितों के लिए ₹1,00,000 का कवर।",
+      "mr": "महाराष्ट्रातील नोंदणीकृत रुग्णालयांमध्ये प्रति कुटुंब प्रति वर्ष ₹5,00,000 पर्यंत कॅशलेस उपचार आणि अपघातग्रस्तांसाठी ₹1,00,000 संरक्षण."
+    },
+    "eligibility": {
+      "en": "Covers Maharashtra resident families with Yellow, Orange, or White Ration Cards or Maharashtra Domicile Certificate.",
+      "hi": "महाराष्ट्र के पीले, नारंगी या सफेद राशन कार्ड धारक या महाराष्ट्र डोमिसाइल प्रमाणपत्र वाले सभी निवासी परिवार पात्र हैं।",
+      "mr": "महाराष्ट्रातील पिवळे, केशरी किंवा पांढरे रेशन कार्डधारक तसेच महाराष्ट्र अधिवास प्रमाणपत्र असलेली सर्व कुटुंबे पात्र आहेत."
+    },
+    "documents": [
+      "Aadhaar Card (or valid Government Photo ID)",
+      "Ration Card (Yellow / Orange / White) OR Maharashtra Domicile Certificate"
+    ]
+  },
+  {
+    "id": "shravanbal-pension",
+    "level": "Maharashtra State",
+    "category": "Seniors",
+    "stateReq": "Maharashtra",
+    "minAge": 65,
+    "maxAge": 120,
+    "genderReq": "all",
+    "occupations": [
+      "senior",
+      "farmer",
+      "artisan",
+      "other"
+    ],
+    "categories": [
+      "General",
+      "SEBC",
+      "OBC",
+      "SC",
+      "ST"
+    ],
+    "maxIncome": 21000,
+    "officialUrl": "https://sjsa.maharashtra.gov.in/en/scheme/shravan-bal-rajya-nivruttivetan-yojana/",
+    "helpline": "Apply at Tehsildar / Talathi Office or sas.mahait.org",
+    "keywords": [
+      "shravan",
+      "bal",
+      "pension",
+      "old age",
+      "senior",
+      "65",
+      "elderly",
+      "पेन्शन",
+      "पेंशन",
+      "श्रावणबाळ"
+    ],
+    "title": {
+      "en": "Shravan Bal Seva Rajya Nivruttivetan Yojana",
+      "hi": "श्रवण बाल सेवा राज्य निवृत्तिवेतन योजना",
+      "mr": "श्रावणबाळ सेवा राज्य निवृत्तीवेतन योजना"
+    },
+    "benefit": {
+      "en": "₹1,500 per month state pension transferred directly to the senior citizen's bank or post office account.",
+      "hi": "पात्र वरिष्ठ नागरिकों के बैंक या डाकघर खाते में प्रति माह ₹1,500 की राज्य पेंशन।",
+      "mr": "पात्र ज्येष्ठ नागरिकांच्या बँक किंवा पोस्ट खात्यात दरमहा ₹1,500 राज्य निवृत्तीवेतन."
+    },
+    "eligibility": {
+      "en": "Destitute senior citizens aged 65+ in Maharashtra (15+ years residence), BPL or annual family income below ₹21,000 (₹50,000 if disabled).",
+      "hi": "महाराष्ट्र में कम से कम 15 वर्षों से रह रहे 65+ वर्ष के निराश्रित वरिष्ठ नागरिक, जो BPL सूची में हैं या वार्षिक आय ₹21,000 से कम है।",
+      "mr": "महाराष्ट्रात किमान 15 वर्षे वास्तव्य असलेले 65+ वयाचे निराधार ज्येष्ठ नागरिक, BPL यादीत किंवा वार्षिक उत्पन्न ₹21,000 पेक्षा कमी."
+    },
+    "documents": [
+      "Age Proof (65+ years)",
+      "Maharashtra Residence Proof (15+ years)",
+      "BPL Card or Annual Income Certificate (< ₹21,000)",
+      "Aadhaar Card",
+      "Bank or Post Office Passbook"
+    ]
+  },
+  {
+    "id": "pm-kisan",
+    "level": "Central Government",
+    "category": "Farmers",
+    "stateReq": "Any",
+    "minAge": 18,
+    "maxAge": 120,
+    "genderReq": "all",
+    "occupations": [
+      "farmer"
+    ],
+    "categories": [
+      "General",
+      "SEBC",
+      "OBC",
+      "SC",
+      "ST"
+    ],
+    "maxIncome": 10000000,
+    "officialUrl": "https://pmkisan.gov.in/",
+    "helpline": "PM-KISAN Portal: pmkisan.gov.in (e-KYC Mandatory)",
+    "keywords": [
+      "kisan",
+      "farmer",
+      "agriculture",
+      "farming",
+      "land",
+      "7/12",
+      "शेतकरी",
+      "किसान"
+    ],
+    "title": {
+      "en": "PM-KISAN Samman Nidhi",
+      "hi": "पीएम-किसान सम्मान निधि योजना",
+      "mr": "पीएम-किसान सन्मान निधी योजना"
+    },
+    "benefit": {
+      "en": "Direct income support installments transferred to eligible landholding farmer families via DBT (e-KYC mandatory).",
+      "hi": "पात्र भूमिधारक किसान परिवारों को DBT के माध्यम से सीधी आर्थिक सहायता किस्तें (e-KYC अनिवार्य)।",
+      "mr": "पात्र भूधारक शेतकरी कुटुंबांना DBT द्वारे थेट आर्थिक मदत हप्ते (e-KYC अनिवार्य)."
+    },
+    "eligibility": {
+      "en": "Eligible landholding farmer families across India (one beneficiary per family; subject to exclusion rules).",
+      "hi": "भारत के पात्र भूमिधारक किसान परिवार (प्रति परिवार एक लाभार्थी)।",
+      "mr": "भारतातील पात्र भूधारक शेतकरी कुटुंबे (प्रति कुटुंब एक लाभार्थी)."
+    },
+    "documents": [
+      "Aadhaar Card (with e-KYC)",
+      "Land Ownership Records (7/12 Extract)",
+      "Aadhaar-linked Bank Account"
+    ]
+  },
+  {
+    "id": "pm-vishwakarma",
+    "level": "Central Government",
+    "category": "Artisans",
+    "stateReq": "Any",
+    "minAge": 18,
+    "maxAge": 120,
+    "genderReq": "all",
+    "occupations": [
+      "artisan"
+    ],
+    "categories": [
+      "General",
+      "SEBC",
+      "OBC",
+      "SC",
+      "ST"
+    ],
+    "maxIncome": 10000000,
+    "officialUrl": "https://pmvishwakarma.gov.in/",
+    "helpline": "Enroll via nearest Common Service Centre (CSC) on pmvishwakarma.gov.in",
+    "keywords": [
+      "vishwakarma",
+      "artisan",
+      "carpenter",
+      "tailor",
+      "mason",
+      "potter",
+      "loan",
+      "toolkit",
+      "कारीगर",
+      "कारागीर",
+      "विश्वकर्मा"
+    ],
+    "title": {
+      "en": "PM Vishwakarma Yojana (Traditional Artisans)",
+      "hi": "पीएम विश्वकर्मा योजना (पारंपरिक कारीगर)",
+      "mr": "पीएम विश्वकर्मा योजना (पारंपरिक कारागीर)"
+    },
+    "benefit": {
+      "en": "Official Vishwakarma Certificate & ID, 5–7 day training (₹500/day stipend), ₹15,000 toolkit e-voucher, and collateral-free loans up to ₹1 lakh (1st) & ₹2 lakh (2nd) at 5% interest.",
+      "hi": "विश्वकर्मा प्रमाणपत्र व ID, 5–7 दिन प्रशिक्षण (₹500/दिन भत्ता), ₹15,000 टूलकिट ई-वाउचर, और 5% ब्याज पर ₹1 लाख व ₹2 लाख तक का ऋण।",
+      "mr": "विश्वकर्मा प्रमाणपत्र व ID, 5–7 दिवस प्रशिक्षण (₹500/दिवस स्टायपेंड), ₹15,000 टूलकिट ई-व्हाउचर आणि 5% व्याजाने ₹1 लाख व ₹2 लाखांपर्यंत कर्ज."
+    },
+    "eligibility": {
+      "en": "Self-employed artisans aged 18+ working with hands and tools in 18 traditional trades. One member per family; no government employee in immediate family.",
+      "hi": "18+ वर्ष के स्व-रोजगार कारीगर जो 18 पारंपरिक व्यवसायों में कार्यरत हैं। प्रति परिवार एक सदस्य पात्र।",
+      "mr": "18+ वयाचे स्वयंरोजगार कारागीर जे 18 पारंपरिक व्यवसायांत कार्यरत आहेत. प्रति कुटुंब एक सदस्य पात्र."
+    },
+    "documents": [
+      "Aadhaar Card",
+      "Active Mobile Number linked to Aadhaar",
+      "Bank Account Details",
+      "Ration Card (or Aadhaar of family members)"
+    ]
+  }
+]
